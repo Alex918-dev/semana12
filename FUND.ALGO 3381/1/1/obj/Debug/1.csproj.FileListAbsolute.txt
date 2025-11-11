@@ -1,0 +1,11 @@
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\bin\Debug\1.exe.config
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\bin\Debug\1.exe
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\bin\Debug\1.pdb
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\bin\Debug\ClassLibrary1.dll
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\bin\Debug\ClassLibrary1.pdb
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\obj\Debug\1.csproj.AssemblyReference.cache
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\obj\Debug\1.csproj.CoreCompileInputs.cache
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\obj\Debug\1.csproj.Up2Date
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\obj\Debug\1.exe
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\obj\Debug\1.pdb
+C:\Users\UCLABRED01\Videos\Grabaciones de pantalla\1\1\obj\Debug\1.exe.config
